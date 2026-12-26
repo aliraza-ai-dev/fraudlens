@@ -1,0 +1,21 @@
+{
+  "test_AP": 0.4912283817290675,
+  "amount_only": {
+    "reviewed": 200,
+    "caught": 33,
+    "false_alerts": 167,
+    "missed": 137,
+    "precision": 0.165,
+    "recall": 0.19411764705882353,
+    "flagged_fraud_amount": 1048108.16
+  },
+  "model": {
+    "reviewed": 200,
+    "caught": 86,
+    "false_alerts": 114,
+    "missed": 84,
+    "precision": 0.43,
+    "recall": 0.5058823529411764,
+    "flagged_fraud_amount": 1274689.74
+  }
+}
